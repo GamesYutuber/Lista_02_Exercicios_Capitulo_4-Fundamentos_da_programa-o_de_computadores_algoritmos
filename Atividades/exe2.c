@@ -1,4 +1,3 @@
-//Não terminado e ta errado aparentaente, mas é o que tem no momento!
 #include <Windows.h>
 #include <stdio.h>
 
